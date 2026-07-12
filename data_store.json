@@ -1,0 +1,162 @@
+{
+  "current_profile_state": {
+    "name": "Tejsahan Simham",
+    "contact": {
+      "email": "sahantej2508@gmail.com",
+      "phone": "+91-7893977191",
+      "location": "Bangalore, India"
+    },
+    "skills": [
+      {
+        "name": "React.js",
+        "level": "strong"
+      },
+      {
+        "name": "Java Spring Boot",
+        "level": "strong"
+      },
+      {
+        "name": "Microservices",
+        "level": "strong"
+      },
+      {
+        "name": "Python",
+        "level": "strong"
+      },
+      {
+        "name": "LangChain",
+        "level": "strong"
+      },
+      {
+        "name": "Docker",
+        "level": "moderate"
+      },
+      {
+        "name": "GitLab CI/CD",
+        "level": "strong"
+      },
+      {
+        "name": "Selenium",
+        "level": "strong"
+      },
+      {
+        "name": "AI Product Management",
+        "level": "moderate"
+      },
+      {
+        "name": "Agile",
+        "level": "moderate"
+      },
+      {
+        "name": "Scrum",
+        "level": "moderate"
+      },
+      {
+        "name": "Figma",
+        "level": "moderate"
+      },
+      {
+        "name": "TensorFlow",
+        "level": "weak"
+      },
+      {
+        "name": "Scikit-learn",
+        "level": "weak"
+      }
+    ],
+    "tools": [
+      "React.js",
+      "Java Spring Boot",
+      "Python",
+      "LangChain",
+      "Docker",
+      "GitLab CI/CD",
+      "Selenium",
+      "Figma",
+      "TensorFlow",
+      "Scikit-learn"
+    ],
+    "experience_level": "mid",
+    "experience": [
+      {
+        "title": "Software Engineer – Full Stack Developer",
+        "company": "NatWest Group",
+        "dates": "July 2023 - March 2025",
+        "highlights": [
+          "Built an enterprise eForms dashboard using ReactJS, centralizing form access, case tracking, and workflow insights across multiple NatWest business units.",
+          "Developed a PDF-to-eForms conversion tool using Python and PyPDF2, digitizing internal paper-based workflows and eliminating over 1.5 million sheets of paper annually.",
+          "Integrated IAM and TYK API Gateway for a newly launched internal platform, enabling secure authentication, access control, and seamless API communication.",
+          "Managed end-to-end PCFS cloud deployment activities and optimized GitLab CI/CD pipelines, reducing deployment time by 93%.",
+          "Designed and implemented a Selenium-based bulk eForms automation testing tool, reducing manual QA effort by 90%."
+        ]
+      },
+      {
+        "title": "Software Engineer – Full Stack Developer",
+        "company": "NatWest Group",
+        "dates": "April 2025 - Present",
+        "highlights": [
+          "Architected and built a micro-frontend success story workflow platform, enabling employees to submit achievement stories through manager and skip-level approval chains.",
+          "Developed an employee asset ordering system for workplace resources, streamlining approval workflows across HR, Property Desk, and IT.",
+          "Built the IAP (Interest Adjustment Process) dashboard with advanced filters and complex data views, contributing to backend services using Java Spring Boot microservices.",
+          "Implemented the Extracts Generation and Auditing module with bulk file upload capabilities, enabling compliance teams to process large datasets and generate audit-ready reports.",
+          "Delivered customer onboarding and remedial case management screens by building end-to-end UI workflows and supporting backend development using Java Spring Boot microservices."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering - ECE",
+        "institution": "SSN College of Engineering",
+        "year": "2023"
+      }
+    ],
+    "certifications": [
+      "Professional certification in Generative AI and Agentic AI (BIA)"
+    ],
+    "projects": [
+      {
+        "title": "AI Training Assistant – Production RAG Chatbot (BIA Capstone Project)",
+        "description": "Built an enterprise onboarding assistant using LangChain, ChromaDB, OpenAI GPT-4o-mini, and Streamlit, enabling employees to get instant answers across company policies, role guidance, and internal processes through RAG."
+      },
+      {
+        "title": "Healthcare Guidelines RAG Assistant (Spinnaker Analytics)",
+        "description": "Developed a healthcare-focused RAG system using FastAPI, FAISS."
+      }
+    ],
+    "domains": [
+      "Banking",
+      "Healthcare"
+    ],
+    "learning_areas": []
+  },
+  "profile_uploaded": true,
+  "profile_raw_text": "Tejsahan Simham\n* Bangalore, India | +91-7893977191 | # sahantej2508@gmail.com | (cid:239) LinkedIn\nPROFESSIONAL SUMMARY\nSoftware Engineer with nearly 3 years of experience at NatWest Group, designing and building React micro-frontend applications\nand Java Spring Boot microservices across regulated enterprise banking platforms. Delivered production UI screens, dashboards,\nand end-to-end workflows spanning customer onboarding, approval processes, compliance operations, and internal banking\nsystems, with a strong focus on solving operational bottlenecks through process automation, CI/CD optimization, and full\ndeployment ownership. Completed a professional certification in Generative AI and Agentic AI (BIA), with hands-on experience\nbuilding production-ready RAG systems, agentic workflows, and LLM observability pipelines. Currently pursuing AI Product\nManagement certification at Bitsom, focused on translating technical AI capabilities into scalable, business-driven products with\nmeasurable impact.\nTECHNICAL SKILLS\nFrontend Development: React.js, Micro-Frontends, JavaScript (ES6+), TypeScript, HTML5, CSS3, Bootstrap, Angular.js,\nVite, Webpack, Responsive UI, State Management, REST API Integration\nBackend Development: Java, Spring Boot, Spring MVC, Microservices, Python, FastAPI, Node.js, Express.js, RESTful\nAPIs, Webhooks\nGenerative AI & Agentic AI: LangChain, LangGraph, LlamaIndex, RAG Pipelines, Agentic AI Workflows, Prompt\nEngineering, OpenAI API, MCP (Model Context Protocol), AutoGen, CrewAI, AI Guardrails, LLM Observability,\nConversational Memory, Semantic Search\nVector Databases & Data: ChromaDB, Pinecone, FAISS, PostgreSQL, MySQL, MongoDB, SQLite, Redis, SQL, Data\nModelling\nDevOps / Cloud / Deployment: Docker, Git, GitHub, GitLab, GitLab CI/CD, PCFS Deployment, Cloud Deployment,\nRelease Management\nMonitoring & Observability: Grafana, LangSmith, Langfuse, LLM Monitoring, Performance Optimisation, System\nObservability\nProduct & Delivery: AI Product Management, PRD Writing, Agile, Scrum, Jira, Stakeholder Management, User Story\nMapping, Cross-Functional Collaboration\nTesting & Automation: Selenium, Automation Testing, End-to-End Testing, Regression Testing, QA Automation\nDesign & Prototyping: Figma, Responsive Design, UI/UX Principles\nOther Tools & Libraries: Postman, PyPDF2, Streamlit, TensorFlow, Scikit-learn, Pandas, NumPy, Power BI, MS Excel\nWORK EXPERIENCE\nNatWest Group, Bangalore, India Software Engineer – Full Stack Developer\nTeam 1: eForms Platform July 2023 - March 2025\n• Built an enterprise eForms dashboard using ReactJS, centralizing form access, case tracking, and workflow\ninsights across multiple NatWest business units, significantly improving operational efficiency and reducing\ndependency on fragmented manual processes.\n• Developed a PDF-to-eForms conversion tool using Python and PyPDF2, digitizing internal paper-based\nworkflows and eliminating over 1.5 million sheets of paper annually.\n• Integrated IAM and TYK API Gateway for a newly launched internal platform, enabling secure\nauthentication, access control, and seamless API communication while improving platform reliability.\n• Managed end-to-end PCFS cloud deployment activities and optimized GitLab CI/CD pipelines, reducing\ndeployment time by 93% and significantly improving release speed and production stability.\n• Designed and implemented a Selenium-based bulk eForms automation testing tool, reducing manual QA\neffort by 90% and enabling faster regression testing across large-scale validation workflows.\nTeam 2: Strategic Solutions April 2025 - Present\n• Architected and built a micro-frontend success story workflow platform, enabling employees to submit\nachievement stories through manager and skip-level approval chains, adopted by 2,000+ employees across\nmultiple business units.\n• Developed an employee asset ordering system for workplace resources, streamlining approval workflows\nacross HR, Property Desk, and IT, reducing procurement turnaround time by an estimated 60%.\n• Built the IAP (Interest Adjustment Process) dashboard with advanced filters and complex data views,\nwhile contributing to backend services using Java Spring Boot microservices, improving accuracy and\nreducing manual intervention for banking operations teams.\n• Implemented the Extracts Generation and Auditing module with bulk file upload capabilities, enabling\ncompliance teams to process large datasets and generate audit-ready reports, reducing manual extraction effort\nby an estimated 70%.\n• Delivered customer onboarding and remedial case management screens by building end-to-end UI\nworkflows and supporting backend development using Java Spring Boot microservices, improving case\nresolution speed and workflow transparency.\nEDUCATION\nSSN College of Engineering Jul 2019 - May 2023\nBachelor of Engineering - ECE (CGPA: 9.07/10) – Top 10% Chennai, India\nPROJECTS\n1. AI Training Assistant – Production RAG Chatbot (BIA Capstone Project)\n• Built an enterprise onboarding assistant using LangChain, ChromaDB, OpenAI GPT-4o-mini, and Streamlit,\nenabling employees to get instant answers across company policies, role guidance, and internal processes\nthrough RAG.\n• Designed a 4-route intelligent query classifier (Company Info, Role Guidance, Policies, Direct Chat), achieving\n95%+ routing accuracy with citation-backed and context-aware responses.\n• Implemented persistent chat history, 10-turn conversation memory, and secure authentication using SQLite and\nbcrypt for seamless multi-turn conversations and enterprise-grade session management.\n• Added AI guardrails including PII detection, harmful content filtering, prompt injection protection, and rate\nlimiting, ensuring secure and compliant enterprise AI usage.\n• Deployed on Streamlit Cloud with response time under 2 seconds, supporting scalable usage with reliable\nretrieval and source-backed answers.\n2. Healthcare Guidelines RAG Assistant (Spinnaker Analytics)\n• Developed a healthcare-focused RAG system using FastAPI, FAISS, and custom embeddings to answer clinical\nquestions from WHO, NIH, and CDC guidelines with grounded responses and citations.\n• Built a semantic retrieval engine using 256-D vector embeddings and cosine similarity search for fast and\naccurate guideline retrieval.\n• Designed a confidence validation layer to classify outputs as validated or needs review, improving safety for\nhigh-stakes clinical decision support.\n• Achieved 100% Precision@5, 0.98 mean confidence, and 100% validation pass rate, demonstrating strong\nretrieval accuracy and reliable source grounding.\n• Containerized the application using Docker and built evaluation pipelines for retrieval quality and confidence\nscoring.\n3. Equity Research Agent – AI Filing Summarizer (Spinnaker Analytics)\n• Built an AI-powered equity research assistant using FastAPI, React (Vite), and OpenAI GPT-4o-mini to\nsummarize 10-K/10-Q filings into analyst-style highlights, risk bullets, and tone classification.\n• Designed a multi-stage pipeline for document chunking, risk extraction, sentiment analysis, and prompt\norchestration to improve summary quality and contextual accuracy.\n• Implemented a custom evaluation framework measuring groundedness, sentiment agreement, and coherence,\nachieving 77.5% groundedness and 100% structural coherence across 15 filings.\n• Developed an interactive frontend dashboard with filing selection, evaluation score bars, and summary cards for\nfaster analyst review and financial decision-making.\n• Improved explainability by grounding summary outputs to source filings with citation-aware reporting and\nsurfaced risk-heavy sections for reliable analysis.\nCERTIFICATIONS AND RELEVANT COURSES\n1. Full Stack Developer on Java Tech Stack from StackRoute – An NIIT Venture\n2. Generative AI Development – Boston Institute of Analytics (BIA)\n3. Agentic AI Development – Boston Institute of Analytics (BIA)\n4. AI Product Management with Generative AI and Agentic AI – BitSoM (Pursuing Professional Certificate)\n",
+  "reference_style": null,
+  "profile_history": [
+    {
+      "timestamp": "2026-06-28T14:04:37",
+      "change": "Initial profile loaded from uploaded document.",
+      "details": {
+        "skills": [
+          "React.js",
+          "Java Spring Boot",
+          "Microservices",
+          "Python",
+          "LangChain",
+          "Docker",
+          "GitLab CI/CD",
+          "Selenium",
+          "AI Product Management",
+          "Agile",
+          "Scrum",
+          "Figma",
+          "TensorFlow",
+          "Scikit-learn"
+        ],
+        "experience_level": "mid"
+      }
+    }
+  ],
+  "applications": [],
+  "global_analysis": null
+}
